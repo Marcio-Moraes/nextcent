@@ -21,7 +21,7 @@ const Header = () => {
                 </div>
                 <div className="flex gap-6">
                     <div className="flex items-center">
-                        menu
+                        {/* menu */}
                     </div>
                     <div className="hidden md:block">
                         <BotaoLink>
