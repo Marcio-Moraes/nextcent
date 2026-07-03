@@ -18,7 +18,7 @@ const SectionLeiaMais = ({ imageSrc, imageAlt, title, description, buttonText, b
         <div className="flex items-center flex-col gap-2 md:gap-10 md:flex-row">
           
           <div className="w-full flex justify-center lg:w-1/3">
-            <Image src={imageSrc} alt={imageAlt} width={400} height={400} className='w-[250px] h-[250px] md:w-[400px] md:h-[400px]' />
+            <Image src={imageSrc} alt={imageAlt} width={600} height={600} className='w-[250px] h-[250px] lg:w-[400px] lg:h-[400px]' />
           </div>
 
           <div className="w-full lg:w-2/3 p-6 flex flex-col justify-center">
